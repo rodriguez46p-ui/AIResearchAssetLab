@@ -1,0 +1,640 @@
+{
+  "project": "AI Research Asset Lab",
+  "theme": "Modular AI Research Habitat",
+  "description": "A cohesive 2D + 3D asset pack for a fictional AI research habitat: vector iconography, a pixel-art maintenance drone, tileable PBR-ready textures, modular .obj props, and a Three.js viewer.",
+  "generated_at_utc": "2026-05-13T14:34:29Z",
+  "asset_count": 33,
+  "categories": [
+    "concept",
+    "model",
+    "pixel",
+    "render",
+    "texture",
+    "vector"
+  ],
+  "assets": [
+    {
+      "id": "icon_ai_core",
+      "name": "AI Core",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_ai_core.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "ai",
+        "logo"
+      ]
+    },
+    {
+      "id": "icon_hazard",
+      "name": "Hazard",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_hazard.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "warning",
+        "hazard"
+      ]
+    },
+    {
+      "id": "icon_radiation",
+      "name": "Radiation",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_radiation.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "warning",
+        "radiation"
+      ]
+    },
+    {
+      "id": "icon_data",
+      "name": "Data Module",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_data.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "data",
+        "storage"
+      ]
+    },
+    {
+      "id": "icon_sensor",
+      "name": "Sensor",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_sensor.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "scan",
+        "telemetry"
+      ]
+    },
+    {
+      "id": "icon_power",
+      "name": "Power",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_power.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "power",
+        "energy"
+      ]
+    },
+    {
+      "id": "icon_lock",
+      "name": "Access Lock",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_lock.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "security",
+        "auth"
+      ]
+    },
+    {
+      "id": "icon_warning",
+      "name": "Warning",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_warning.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "alert"
+      ]
+    },
+    {
+      "id": "icon_lab",
+      "name": "Lab Sample",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_lab.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "research",
+        "sample"
+      ]
+    },
+    {
+      "id": "icon_terminal",
+      "name": "Terminal",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_terminal.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "console",
+        "shell"
+      ]
+    },
+    {
+      "id": "icon_circuit",
+      "name": "Circuit",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_circuit.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "infra",
+        "wiring"
+      ]
+    },
+    {
+      "id": "icon_dataflow",
+      "name": "Data Flow",
+      "category": "vector",
+      "format": "svg",
+      "path": "assets/vector/icons/icon_dataflow.svg",
+      "dimensions": [
+        64,
+        64
+      ],
+      "intended_use": "UI / signage / HUD overlay",
+      "source_tool": "Inkscape-style vector workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "ui",
+        "topology",
+        "network"
+      ]
+    },
+    {
+      "id": "icon_contact_sheet",
+      "name": "Icon contact sheet",
+      "category": "vector",
+      "format": "png",
+      "path": "assets/vector/icon_contact_sheet.png",
+      "dimensions": [
+        730,
+        682
+      ],
+      "intended_use": "README / portfolio preview",
+      "source_tool": "PIL composite of the same primitives that produced the SVGs",
+      "license": "MIT",
+      "tags": [
+        "contact-sheet"
+      ]
+    },
+    {
+      "id": "drone_spritesheet",
+      "name": "Maintenance drone sprite sheet",
+      "category": "pixel",
+      "format": "png+json",
+      "path": "assets/pixel/drone_spritesheet.png",
+      "metadata_path": "assets/pixel/drone_spritesheet.json",
+      "dimensions": [
+        256,
+        128
+      ],
+      "frames": 8,
+      "frame_size": [
+        64,
+        64
+      ],
+      "animations": [
+        "idle",
+        "scan",
+        "move",
+        "alert"
+      ],
+      "intended_use": "In-engine sprite for the habitat maintenance unit",
+      "source_tool": "Libresprite/Aseprite-style pixel workflow (procedurally authored)",
+      "license": "MIT",
+      "tags": [
+        "sprite",
+        "character",
+        "drone"
+      ]
+    },
+    {
+      "id": "tex_floor_panel",
+      "name": "Floor panel",
+      "category": "texture",
+      "format": "png",
+      "channel": "diffuse",
+      "path": "assets/textures/floor_panel.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "tileable": true,
+      "intended_use": "Tileable habitat floor panel - bolts, scuffs, bevelled grout.",
+      "source_tool": "GIMP/Krita-style raster workflow (Pillow + tileable value-noise)",
+      "license": "MIT",
+      "tags": [
+        "tileable",
+        "diffuse"
+      ]
+    },
+    {
+      "id": "tex_wall_panel",
+      "name": "Wall panel",
+      "category": "texture",
+      "format": "png",
+      "channel": "diffuse",
+      "path": "assets/textures/wall_panel.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "tileable": true,
+      "intended_use": "Tileable wall panel with vertical channels and accent stripe.",
+      "source_tool": "GIMP/Krita-style raster workflow (Pillow + tileable value-noise)",
+      "license": "MIT",
+      "tags": [
+        "tileable",
+        "diffuse"
+      ]
+    },
+    {
+      "id": "tex_circuit_emissive",
+      "name": "Circuit pattern (emissive)",
+      "category": "texture",
+      "format": "png",
+      "channel": "emissive",
+      "path": "assets/textures/circuit_emissive.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "tileable": true,
+      "intended_use": "Stylized PCB trace pattern, designed as an emissive map.",
+      "source_tool": "GIMP/Krita-style raster workflow (Pillow + tileable value-noise)",
+      "license": "MIT",
+      "tags": [
+        "tileable",
+        "emissive"
+      ]
+    },
+    {
+      "id": "tex_hazard_stripe",
+      "name": "Hazard stripe",
+      "category": "texture",
+      "format": "png",
+      "channel": "decal",
+      "path": "assets/textures/hazard_stripe.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "tileable": true,
+      "intended_use": "Classic 45-degree warning stripe. Tile on access-restricted props.",
+      "source_tool": "GIMP/Krita-style raster workflow (Pillow + tileable value-noise)",
+      "license": "MIT",
+      "tags": [
+        "tileable",
+        "decal"
+      ]
+    },
+    {
+      "id": "texture_contact_sheet",
+      "name": "Texture contact sheet",
+      "category": "texture",
+      "format": "png",
+      "path": "assets/textures/texture_contact_sheet.png",
+      "dimensions": [
+        1104,
+        358
+      ],
+      "intended_use": "README / portfolio preview",
+      "source_tool": "PIL composite",
+      "license": "MIT",
+      "tags": [
+        "contact-sheet"
+      ]
+    },
+    {
+      "id": "model_wall_panel",
+      "name": "Modular wall panel",
+      "category": "model",
+      "format": "obj",
+      "path": "assets/models/wall_panel.obj",
+      "material_library": "assets/models/habitat.mtl",
+      "vertex_count": 76,
+      "triangle_count": 132,
+      "intended_use": "Stackable 2 m x 2.5 m wall section. Pair with floor_tile for full rooms.",
+      "source_tool": "Blender-style modular workflow (procedurally authored, exports clean OBJ + MTL)",
+      "license": "MIT",
+      "tags": [
+        "modular",
+        "sci-fi",
+        "habitat"
+      ]
+    },
+    {
+      "id": "model_floor_tile",
+      "name": "Floor tile",
+      "category": "model",
+      "format": "obj",
+      "path": "assets/models/floor_tile.obj",
+      "material_library": "assets/models/habitat.mtl",
+      "vertex_count": 56,
+      "triangle_count": 84,
+      "intended_use": "2 m x 2 m floor tile with raised border and cyan inset cross.",
+      "source_tool": "Blender-style modular workflow (procedurally authored, exports clean OBJ + MTL)",
+      "license": "MIT",
+      "tags": [
+        "modular",
+        "sci-fi",
+        "habitat"
+      ]
+    },
+    {
+      "id": "model_ai_core",
+      "name": "AI core console",
+      "category": "model",
+      "format": "obj",
+      "path": "assets/models/ai_core.obj",
+      "material_library": "assets/models/habitat.mtl",
+      "vertex_count": 214,
+      "triangle_count": 392,
+      "intended_use": "Centerpiece prop: pedestal + console + floating data ring.",
+      "source_tool": "Blender-style modular workflow (procedurally authored, exports clean OBJ + MTL)",
+      "license": "MIT",
+      "tags": [
+        "modular",
+        "sci-fi",
+        "habitat"
+      ]
+    },
+    {
+      "id": "model_sensor_pod",
+      "name": "Sensor pod",
+      "category": "model",
+      "format": "obj",
+      "path": "assets/models/sensor_pod.obj",
+      "material_library": "assets/models/habitat.mtl",
+      "vertex_count": 198,
+      "triangle_count": 364,
+      "intended_use": "Wall-mounted pod with emissive lens. Mounts to wall_panel.",
+      "source_tool": "Blender-style modular workflow (procedurally authored, exports clean OBJ + MTL)",
+      "license": "MIT",
+      "tags": [
+        "modular",
+        "sci-fi",
+        "habitat"
+      ]
+    },
+    {
+      "id": "model_crate",
+      "name": "Equipment crate",
+      "category": "model",
+      "format": "obj",
+      "path": "assets/models/crate.obj",
+      "material_library": "assets/models/habitat.mtl",
+      "vertex_count": 120,
+      "triangle_count": 180,
+      "intended_use": "1 m equipment crate with hazard stripe and corner brackets.",
+      "source_tool": "Blender-style modular workflow (procedurally authored, exports clean OBJ + MTL)",
+      "license": "MIT",
+      "tags": [
+        "modular",
+        "sci-fi",
+        "habitat"
+      ]
+    },
+    {
+      "id": "model_drone",
+      "name": "Maintenance drone",
+      "category": "model",
+      "format": "obj",
+      "path": "assets/models/drone.obj",
+      "material_library": "assets/models/habitat.mtl",
+      "vertex_count": 436,
+      "triangle_count": 792,
+      "intended_use": "Low-poly drone matching the pixel-art character.",
+      "source_tool": "Blender-style modular workflow (procedurally authored, exports clean OBJ + MTL)",
+      "license": "MIT",
+      "tags": [
+        "modular",
+        "sci-fi",
+        "habitat"
+      ]
+    },
+    {
+      "id": "habitat_mtl",
+      "name": "Habitat material library",
+      "category": "model",
+      "format": "mtl",
+      "path": "assets/models/habitat.mtl",
+      "intended_use": "Shared material library referenced by all models",
+      "source_tool": "Hand-authored Wavefront MTL",
+      "license": "MIT",
+      "tags": [
+        "materials"
+      ]
+    },
+    {
+      "id": "render_ai_core",
+      "name": "Preview render: ai_core",
+      "category": "render",
+      "format": "png",
+      "path": "assets/renders/render_ai_core.png",
+      "source_model": "assets/models/ai_core.obj",
+      "dimensions": [
+        640,
+        640
+      ],
+      "intended_use": "Portfolio preview",
+      "source_tool": "Custom NumPy/Pillow software renderer",
+      "license": "MIT",
+      "tags": [
+        "preview",
+        "render"
+      ]
+    },
+    {
+      "id": "render_crate",
+      "name": "Preview render: crate",
+      "category": "render",
+      "format": "png",
+      "path": "assets/renders/render_crate.png",
+      "source_model": "assets/models/crate.obj",
+      "dimensions": [
+        640,
+        640
+      ],
+      "intended_use": "Portfolio preview",
+      "source_tool": "Custom NumPy/Pillow software renderer",
+      "license": "MIT",
+      "tags": [
+        "preview",
+        "render"
+      ]
+    },
+    {
+      "id": "render_drone",
+      "name": "Preview render: drone",
+      "category": "render",
+      "format": "png",
+      "path": "assets/renders/render_drone.png",
+      "source_model": "assets/models/drone.obj",
+      "dimensions": [
+        640,
+        640
+      ],
+      "intended_use": "Portfolio preview",
+      "source_tool": "Custom NumPy/Pillow software renderer",
+      "license": "MIT",
+      "tags": [
+        "preview",
+        "render"
+      ]
+    },
+    {
+      "id": "render_floor_tile",
+      "name": "Preview render: floor_tile",
+      "category": "render",
+      "format": "png",
+      "path": "assets/renders/render_floor_tile.png",
+      "source_model": "assets/models/floor_tile.obj",
+      "dimensions": [
+        640,
+        640
+      ],
+      "intended_use": "Portfolio preview",
+      "source_tool": "Custom NumPy/Pillow software renderer",
+      "license": "MIT",
+      "tags": [
+        "preview",
+        "render"
+      ]
+    },
+    {
+      "id": "render_sensor_pod",
+      "name": "Preview render: sensor_pod",
+      "category": "render",
+      "format": "png",
+      "path": "assets/renders/render_sensor_pod.png",
+      "source_model": "assets/models/sensor_pod.obj",
+      "dimensions": [
+        640,
+        640
+      ],
+      "intended_use": "Portfolio preview",
+      "source_tool": "Custom NumPy/Pillow software renderer",
+      "license": "MIT",
+      "tags": [
+        "preview",
+        "render"
+      ]
+    },
+    {
+      "id": "render_wall_panel",
+      "name": "Preview render: wall_panel",
+      "category": "render",
+      "format": "png",
+      "path": "assets/renders/render_wall_panel.png",
+      "source_model": "assets/models/wall_panel.obj",
+      "dimensions": [
+        640,
+        640
+      ],
+      "intended_use": "Portfolio preview",
+      "source_tool": "Custom NumPy/Pillow software renderer",
+      "license": "MIT",
+      "tags": [
+        "preview",
+        "render"
+      ]
+    },
+    {
+      "id": "habitat_concept",
+      "name": "Habitat concept board",
+      "category": "concept",
+      "format": "png",
+      "path": "assets/concept/01_habitat_concept.png",
+      "dimensions": [
+        1600,
+        1000
+      ],
+      "intended_use": "Portfolio hero image / pitch deck cover",
+      "source_tool": "Krita-style concept board (PIL composite of generated assets)",
+      "license": "MIT",
+      "tags": [
+        "concept",
+        "hero"
+      ]
+    }
+  ]
+}

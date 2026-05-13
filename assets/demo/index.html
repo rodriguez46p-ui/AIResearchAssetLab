@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Research Asset Lab - viewer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <span class="title">AI Research Asset Lab</span>
+    <span class="subtitle">interactive viewer</span>
+  </div>
+  <nav class="tabs">
+    <button class="tab is-active" data-tab="three">3D Props</button>
+    <button class="tab" data-tab="icons">Icons</button>
+    <button class="tab" data-tab="pixel">Sprite</button>
+    <button class="tab" data-tab="textures">Textures</button>
+  </nav>
+</header>
+
+<main>
+  <!-- 3D viewer -->
+  <section class="panel" id="tab-three">
+    <aside class="sidebar">
+      <h2>Models</h2>
+      <ul id="model-list" class="list"></ul>
+      <h3>Camera</h3>
+      <label>Yaw <input id="yaw" type="range" min="-180" max="180" value="35"></label>
+      <label>Pitch <input id="pitch" type="range" min="-89" max="89" value="18"></label>
+      <label class="check">
+        <input id="auto-rotate" type="checkbox" checked> auto-rotate
+      </label>
+      <div class="meta">
+        <p id="meta-name">-</p>
+        <p id="meta-stats" class="dim">-</p>
+        <p id="meta-use" class="dim small">-</p>
+      </div>
+    </aside>
+    <div class="viewer">
+      <canvas id="three-canvas"></canvas>
+      <div id="three-fallback" class="fallback" hidden>
+        Three.js could not load from the CDN. Open this page over HTTP
+        (e.g. <code>python -m http.server</code>) so the OBJ files can be
+        fetched.
+      </div>
+    </div>
+  </section>
+
+  <!-- Icons -->
+  <section class="panel hidden" id="tab-icons">
+    <div class="grid" id="icon-grid"></div>
+  </section>
+
+  <!-- Pixel -->
+  <section class="panel hidden" id="tab-pixel">
+    <div class="pixel-stage">
+      <div class="pixel-frame">
+        <canvas id="pixel-canvas" width="256" height="256"></canvas>
+      </div>
+      <div class="pixel-controls">
+        <h2>Drone sprite</h2>
+        <p class="dim">8 frames - idle / scan / move / alert</p>
+        <div class="row">
+          <button data-tag="idle" class="tag is-active">idle</button>
+          <button data-tag="scan" class="tag">scan</button>
+          <button data-tag="move" class="tag">move</button>
+          <button data-tag="alert" class="tag">alert</button>
+        </div>
+        <p class="small dim">JSON metadata is Aseprite-compatible.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Textures -->
+  <section class="panel hidden" id="tab-textures">
+    <div class="grid" id="texture-grid"></div>
+  </section>
+</main>
+
+<footer class="bottombar">
+  <span>github.com/.../AIResearchAssetLab</span>
+  <span class="dim">MIT - original assets - regenerate via <code>python src/generate_assets.py</code></span>
+</footer>
+
+<!-- Three.js + OBJLoader from a CDN. Demo also works offline if the
+     scripts are downloaded into ./vendor/. -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/loaders/OBJLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/loaders/MTLLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
